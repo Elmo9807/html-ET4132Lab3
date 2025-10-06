@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+   <meta charset="utf-8" />
+   <title>"ET4132 Lab 3"</title>
+   <style>
+      body {
+	     background-color: blue;
+		 }
+    </style>
+</head>
+
+<body>
+
+<h1> This is my Lab 3 Assignment </h1>
+<h2> Forename: Dylan; Surname: O'Halloran; Student ID Number: 17238811;
+
+<img src
+
+</body>
+
+</html>
